@@ -9,7 +9,7 @@ profile:
   image: profile.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Bureau 480$</p>
+    <p>Bureau 480</p>
     <p>Bâtiment IMAG - 150 Place du Torrent </p>
     <p>Domaine universitaire de Saint Martin d’Hères</p>
     <p>38400 Saint Martin d’Hères</p>
