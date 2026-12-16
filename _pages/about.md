@@ -9,9 +9,11 @@ profile:
   image: profile.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Bureau M7 318</p>
-    <p>46 Allée d'Italie</p>
-    <p>69364 Lyon Cedex 07</p>
+    <p>Bureau 480$</p>
+    <p>Bâtiment IMAG - 150 Place du Torrent </p>
+    <p>Domaine universitaire de Saint Martin d’Hères</p>
+    <p>38400 Saint Martin d’Hères</p>
+    <p>FRANCE</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -28,7 +30,7 @@ announcements:
 ---
 
 Hi! I am Jui-Hsuan Wu!
-I'll soon be joining [Grenoble INP - UGA](https://www.grenoble-inp.fr/en) as a Maître de Conférences (assistant professor). I also go by the name Ray.
+I am a Maître de Conférences (assistant professor) at [Grenoble INP - UGA](https://www.grenoble-inp.fr/en). I am also a member of the [CAPP](https://capp.imag.fr/lig-capp.imag.fr/index.html) team at [Laboratoire d'Informatique de Grenoble](https://www.liglab.fr/fr). I sometimes go by the name Ray.
 
 Before, 
 I was a postdoctoral researcher in the [Plume](https://www.ens-lyon.fr/LIP/PLUME/) team, [LIP](https://www.ens-lyon.fr/LIP/), ENS Lyon, funded by the ANR project [RECIPROG](https://www.irif.fr/reciprog/index).
