@@ -13,7 +13,7 @@ profile:
     <p>Bâtiment IMAG - 150 Place du Torrent </p>
     <p>Domaine universitaire de Saint Martin d’Hères</p>
     <p>38400 Saint Martin d’Hères</p>
-    <p>FRANCE</p>
+    <p>France</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
